@@ -1,0 +1,1332 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4227A7472EFB311400E16528 /* Gboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 42946C632EF73DB0001642E1 /* Gboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		42D527262EFA584100A288C2 /* ISEmojiView in Frameworks */ = {isa = PBXBuildFile; productRef = 42D527252EFA584100A288C2 /* ISEmojiView */; };
+		42D527282EFA59F000A288C2 /* ISEmojiView in Frameworks */ = {isa = PBXBuildFile; productRef = 42D527272EFA59F000A288C2 /* ISEmojiView */; };
+		42D5272A2EFA5A4A00A288C2 /* EmojiData in Resources */ = {isa = PBXBuildFile; fileRef = 42D527292EFA5A4A00A288C2 /* EmojiData */; };
+		42D5272B2EFA5A5E00A288C2 /* EmojiData in Resources */ = {isa = PBXBuildFile; fileRef = 42D527292EFA5A4A00A288C2 /* EmojiData */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		421DE7852EFB30CC003B7DA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 12FEBDDE2EEF86E5001E55D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 12FEBDF72EEF876D001E55D9;
+			remoteInfo = gBoard;
+		};
+		421DE7882EFB30D8003B7DA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 12FEBDDE2EEF86E5001E55D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 12FEBDF72EEF876D001E55D9;
+			remoteInfo = gBoard;
+		};
+		421DE78A2EFB30E0003B7DA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 12FEBDDE2EEF86E5001E55D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 12FEBDF72EEF876D001E55D9;
+			remoteInfo = gBoard;
+		};
+		421DE78C2EFB30F2003B7DA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 12FEBDDE2EEF86E5001E55D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 12FEBDF72EEF876D001E55D9;
+			remoteInfo = gBoard;
+		};
+		421DE78E2EFB30F9003B7DA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 12FEBDDE2EEF86E5001E55D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 12FEBDF72EEF876D001E55D9;
+			remoteInfo = gBoard;
+		};
+		4227A7482EFB311400E16528 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 12FEBDDE2EEF86E5001E55D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 12FEBDF72EEF876D001E55D9;
+			remoteInfo = gBoard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4227A74A2EFB311400E16528 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4227A7472EFB311400E16528 /* Gboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		42946C632EF73DB0001642E1 /* Gboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = Gboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		42946C662EF73DBF001642E1 /* Emoji Kitchen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Emoji Kitchen.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		42D527292EFA5A4A00A288C2 /* EmojiData */ = {isa = PBXFileReference; lastKnownFileType = folder; name = EmojiData; path = gBoard/EmojiData; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		42946C5C2EF739C1001642E1 /* Exceptions for "Gboard" folder in "Gboard" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 12FEBDF72EEF876D001E55D9 /* Gboard */;
+		};
+		42D5271D2EF9D5BE00A288C2 /* Exceptions for "Gboard" folder in "Emoji Kitchen" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				emoji_metadata.json.zip,
+				EmojiData/1f0cf.json,
+				EmojiData/1f3a0.json,
+				EmojiData/1f3a1.json,
+				EmojiData/1f3a2.json,
+				EmojiData/1f3a3.json,
+				EmojiData/1f3a4.json,
+				EmojiData/1f3a7.json,
+				EmojiData/1f3a8.json,
+				EmojiData/1f3aa.json,
+				EmojiData/1f3ac.json,
+				EmojiData/1f3ad.json,
+				EmojiData/1f3ae.json,
+				EmojiData/1f3af.json,
+				EmojiData/1f3b0.json,
+				EmojiData/1f3b1.json,
+				EmojiData/1f3b2.json,
+				EmojiData/1f3b3.json,
+				EmojiData/1f3b6.json,
+				EmojiData/1f3b7.json,
+				EmojiData/1f3b8.json,
+				EmojiData/1f3b9.json,
+				EmojiData/1f3ba.json,
+				EmojiData/1f3bb.json,
+				EmojiData/1f3be.json,
+				EmojiData/1f3bf.json,
+				EmojiData/1f3c0.json,
+				EmojiData/1f3c6.json,
+				EmojiData/1f3c8.json,
+				EmojiData/1f3c9.json,
+				"EmojiData/1f3cd-fe0f.json",
+				"EmojiData/1f3ce-fe0f.json",
+				EmojiData/1f3cf.json,
+				EmojiData/1f3d0.json,
+				EmojiData/1f3d1.json,
+				EmojiData/1f3d2.json,
+				EmojiData/1f3d3.json,
+				"EmojiData/1f3d4-fe0f.json",
+				"EmojiData/1f3d5-fe0f.json",
+				"EmojiData/1f3d6-fe0f.json",
+				"EmojiData/1f3da-fe0f.json",
+				"EmojiData/1f3db-fe0f.json",
+				"EmojiData/1f3dd-fe0f.json",
+				"EmojiData/1f3de-fe0f.json",
+				"EmojiData/1f3df-fe0f.json",
+				EmojiData/1f3e0.json,
+				EmojiData/1f3f0.json,
+				"EmojiData/1f3f5-fe0f.json",
+				EmojiData/1f3f8.json,
+				EmojiData/1f3fa.json,
+				EmojiData/1f004.json,
+				EmojiData/1f4a1.json,
+				EmojiData/1f4a5.json,
+				EmojiData/1f4a7.json,
+				EmojiData/1f4a9.json,
+				EmojiData/1f4aa.json,
+				EmojiData/1f4ab.json,
+				EmojiData/1f4ac.json,
+				EmojiData/1f4ae.json,
+				EmojiData/1f4af.json,
+				EmojiData/1f4b8.json,
+				EmojiData/1f4bb.json,
+				EmojiData/1f4be.json,
+				EmojiData/1f4bf.json,
+				EmojiData/1f4c8.json,
+				EmojiData/1f4c9.json,
+				EmojiData/1f4ca.json,
+				EmojiData/1f4cf.json,
+				EmojiData/1f4da.json,
+				EmojiData/1f4df.json,
+				EmojiData/1f4e0.json,
+				EmojiData/1f4e3.json,
+				EmojiData/1f4e6.json,
+				EmojiData/1f4f0.json,
+				EmojiData/1f4f1.json,
+				EmojiData/1f4f4.json,
+				EmojiData/1f4f7.json,
+				EmojiData/1f4fa.json,
+				EmojiData/1f5a4.json,
+				"EmojiData/1f5a8-fe0f.json",
+				"EmojiData/1f5bc-fe0f.json",
+				"EmojiData/1f5c3-fe0f.json",
+				"EmojiData/1f5d1-fe0f.json",
+				"EmojiData/1f5dd-fe0f.json",
+				"EmojiData/1f5e3-fe0f.json",
+				"EmojiData/1f5ef-fe0f.json",
+				"EmojiData/1f5f3-fe0f.json",
+				EmojiData/1f5fc.json,
+				EmojiData/1f5ff.json,
+				EmojiData/1f6a6.json,
+				EmojiData/1f6a7.json,
+				EmojiData/1f6a8.json,
+				EmojiData/1f6b2.json,
+				"EmojiData/1f6cb-fe0f.json",
+				"EmojiData/1f6cd-fe0f.json",
+				EmojiData/1f6d1.json,
+				EmojiData/1f6d2.json,
+				EmojiData/1f6df.json,
+				"EmojiData/1f6e0-fe0f.json",
+				"EmojiData/1f6e3-fe0f.json",
+				EmojiData/1f6f4.json,
+				EmojiData/1f6f6.json,
+				EmojiData/1f6f7.json,
+				EmojiData/1f6f8.json,
+				EmojiData/1f6f9.json,
+				EmojiData/1f6fc.json,
+				EmojiData/1f9a0.json,
+				EmojiData/1f9a5.json,
+				EmojiData/1f9a9.json,
+				EmojiData/1f9aa.json,
+				EmojiData/1f9b4.json,
+				EmojiData/1f9b7.json,
+				EmojiData/1f9c0.json,
+				EmojiData/1f9c1.json,
+				EmojiData/1f9c2.json,
+				EmojiData/1f9c3.json,
+				EmojiData/1f9c4.json,
+				EmojiData/1f9c5.json,
+				EmojiData/1f9c6.json,
+				EmojiData/1f9c7.json,
+				EmojiData/1f9c8.json,
+				EmojiData/1f9c9.json,
+				EmojiData/1f9ca.json,
+				EmojiData/1f9cb.json,
+				EmojiData/1f9d0.json,
+				EmojiData/1f9e0.json,
+				EmojiData/1f9e1.json,
+				EmojiData/1f9e6.json,
+				EmojiData/1f9e9.json,
+				EmojiData/1f9ea.json,
+				EmojiData/1f9ec.json,
+				EmojiData/1f9f1.json,
+				EmojiData/1f9f2.json,
+				EmojiData/1f9f3.json,
+				EmojiData/1f9f5.json,
+				EmojiData/1f9f6.json,
+				EmojiData/1f9f9.json,
+				EmojiData/1f9fa.json,
+				EmojiData/1f9fc.json,
+				EmojiData/1f9ff.json,
+				EmojiData/1f30a.json,
+				EmojiData/1f30b.json,
+				EmojiData/1f30c.json,
+				EmojiData/1f30d.json,
+				EmojiData/1f31a.json,
+				EmojiData/1f31c.json,
+				EmojiData/1f31d.json,
+				EmojiData/1f31e.json,
+				EmojiData/1f31f.json,
+				"EmojiData/1f32a-fe0f.json",
+				"EmojiData/1f32c-fe0f.json",
+				EmojiData/1f32d.json,
+				EmojiData/1f32e.json,
+				EmojiData/1f32f.json,
+				EmojiData/1f33a.json,
+				EmojiData/1f33b.json,
+				EmojiData/1f33c.json,
+				EmojiData/1f33d.json,
+				EmojiData/1f33e.json,
+				EmojiData/1f33f.json,
+				EmojiData/1f34a.json,
+				EmojiData/1f34b.json,
+				EmojiData/1f34c.json,
+				EmojiData/1f34d.json,
+				EmojiData/1f34e.json,
+				EmojiData/1f35a.json,
+				EmojiData/1f35b.json,
+				EmojiData/1f35c.json,
+				EmojiData/1f35d.json,
+				EmojiData/1f35e.json,
+				EmojiData/1f35f.json,
+				EmojiData/1f36a.json,
+				EmojiData/1f36b.json,
+				EmojiData/1f36c.json,
+				EmojiData/1f36d.json,
+				EmojiData/1f36e.json,
+				EmojiData/1f36f.json,
+				EmojiData/1f37c.json,
+				"EmojiData/1f37d-fe0f.json",
+				EmojiData/1f37e.json,
+				EmojiData/1f37f.json,
+				EmojiData/1f38a.json,
+				"EmojiData/1f39e-fe0f.json",
+				"EmojiData/1f39f-fe0f.json",
+				EmojiData/1f40c.json,
+				EmojiData/1f40d.json,
+				EmojiData/1f40e.json,
+				EmojiData/1f41a.json,
+				EmojiData/1f41d.json,
+				EmojiData/1f41e.json,
+				EmojiData/1f41f.json,
+				EmojiData/1f42d.json,
+				EmojiData/1f42e.json,
+				EmojiData/1f42f.json,
+				EmojiData/1f43a.json,
+				EmojiData/1f43b.json,
+				EmojiData/1f43c.json,
+				EmojiData/1f43e.json,
+				EmojiData/1f44a.json,
+				EmojiData/1f44d.json,
+				EmojiData/1f45c.json,
+				EmojiData/1f45f.json,
+				EmojiData/1f47a.json,
+				EmojiData/1f47b.json,
+				EmojiData/1f47d.json,
+				EmojiData/1f47e.json,
+				EmojiData/1f47f.json,
+				EmojiData/1f48b.json,
+				EmojiData/1f48c.json,
+				EmojiData/1f48d.json,
+				EmojiData/1f48e.json,
+				EmojiData/1f49a.json,
+				EmojiData/1f49b.json,
+				EmojiData/1f49c.json,
+				EmojiData/1f49d.json,
+				EmojiData/1f49e.json,
+				EmojiData/1f50b.json,
+				EmojiData/1f50c.json,
+				EmojiData/1f50e.json,
+				EmojiData/1f52c.json,
+				EmojiData/1f52e.json,
+				"EmojiData/1f54a-fe0f.json",
+				"EmojiData/1f58d-fe0f.json",
+				EmojiData/1f60a.json,
+				EmojiData/1f60b.json,
+				EmojiData/1f60c.json,
+				EmojiData/1f60d.json,
+				EmojiData/1f60e.json,
+				EmojiData/1f60f.json,
+				EmojiData/1f61a.json,
+				EmojiData/1f61b.json,
+				EmojiData/1f61c.json,
+				EmojiData/1f61d.json,
+				EmojiData/1f61e.json,
+				EmojiData/1f61f.json,
+				EmojiData/1f62a.json,
+				EmojiData/1f62b.json,
+				EmojiData/1f62c.json,
+				EmojiData/1f62d.json,
+				"EmojiData/1f62e-200d-1f4a8.json",
+				EmojiData/1f62e.json,
+				EmojiData/1f62f.json,
+				EmojiData/1f64c.json,
+				EmojiData/1f64f.json,
+				EmojiData/1f68c.json,
+				EmojiData/1f69a.json,
+				EmojiData/1f69c.json,
+				EmojiData/1f90d.json,
+				EmojiData/1f90e.json,
+				EmojiData/1f92a.json,
+				EmojiData/1f92b.json,
+				EmojiData/1f92c.json,
+				EmojiData/1f92d.json,
+				EmojiData/1f92e.json,
+				EmojiData/1f92f.json,
+				EmojiData/1f94a.json,
+				EmojiData/1f94b.json,
+				EmojiData/1f94c.json,
+				EmojiData/1f94d.json,
+				EmojiData/1f94e.json,
+				EmojiData/1f94f.json,
+				EmojiData/1f95b.json,
+				EmojiData/1f95c.json,
+				EmojiData/1f95d.json,
+				EmojiData/1f95e.json,
+				EmojiData/1f95f.json,
+				EmojiData/1f96a.json,
+				EmojiData/1f96b.json,
+				EmojiData/1f96c.json,
+				EmojiData/1f96d.json,
+				EmojiData/1f96f.json,
+				EmojiData/1f97a.json,
+				EmojiData/1f98a.json,
+				EmojiData/1f98b.json,
+				EmojiData/1f98c.json,
+				EmojiData/1f99d.json,
+				EmojiData/1f99e.json,
+				EmojiData/1f192.json,
+				EmojiData/1f193.json,
+				EmojiData/1f195.json,
+				EmojiData/1f197.json,
+				EmojiData/1f198.json,
+				EmojiData/1f199.json,
+				EmojiData/1f300.json,
+				EmojiData/1f304.json,
+				EmojiData/1f307.json,
+				EmojiData/1f308.json,
+				"EmojiData/1f321-fe0f.json",
+				"EmojiData/1f327-fe0f.json",
+				"EmojiData/1f329-fe0f.json",
+				EmojiData/1f330.json,
+				EmojiData/1f331.json,
+				EmojiData/1f332.json,
+				EmojiData/1f333.json,
+				EmojiData/1f334.json,
+				EmojiData/1f335.json,
+				"EmojiData/1f336-fe0f.json",
+				EmojiData/1f337.json,
+				EmojiData/1f338.json,
+				EmojiData/1f339.json,
+				EmojiData/1f340.json,
+				EmojiData/1f341.json,
+				EmojiData/1f342.json,
+				EmojiData/1f343.json,
+				EmojiData/1f344.json,
+				EmojiData/1f345.json,
+				EmojiData/1f347.json,
+				EmojiData/1f348.json,
+				EmojiData/1f349.json,
+				EmojiData/1f350.json,
+				EmojiData/1f352.json,
+				EmojiData/1f353.json,
+				EmojiData/1f354.json,
+				EmojiData/1f355.json,
+				EmojiData/1f356.json,
+				EmojiData/1f357.json,
+				EmojiData/1f358.json,
+				EmojiData/1f359.json,
+				EmojiData/1f360.json,
+				EmojiData/1f361.json,
+				EmojiData/1f362.json,
+				EmojiData/1f363.json,
+				EmojiData/1f364.json,
+				EmojiData/1f365.json,
+				EmojiData/1f366.json,
+				EmojiData/1f367.json,
+				EmojiData/1f368.json,
+				EmojiData/1f369.json,
+				EmojiData/1f370.json,
+				EmojiData/1f371.json,
+				EmojiData/1f372.json,
+				EmojiData/1f373.json,
+				EmojiData/1f375.json,
+				EmojiData/1f376.json,
+				EmojiData/1f377.json,
+				EmojiData/1f379.json,
+				EmojiData/1f380.json,
+				EmojiData/1f381.json,
+				EmojiData/1f382.json,
+				EmojiData/1f383.json,
+				EmojiData/1f386.json,
+				EmojiData/1f388.json,
+				EmojiData/1f393.json,
+				"EmojiData/1f397-fe0f.json",
+				"EmojiData/1f399-fe0f.json",
+				EmojiData/1f409.json,
+				EmojiData/1f410.json,
+				EmojiData/1f414.json,
+				EmojiData/1f419.json,
+				EmojiData/1f422.json,
+				EmojiData/1f426.json,
+				EmojiData/1f427.json,
+				EmojiData/1f428.json,
+				EmojiData/1f429.json,
+				EmojiData/1f430.json,
+				EmojiData/1f431.json,
+				EmojiData/1f433.json,
+				EmojiData/1f435.json,
+				EmojiData/1f436.json,
+				EmojiData/1f437.json,
+				EmojiData/1f438.json,
+				EmojiData/1f440.json,
+				"EmojiData/1f441-fe0f.json",
+				EmojiData/1f451.json,
+				EmojiData/1f455.json,
+				EmojiData/1f457.json,
+				EmojiData/1f460.json,
+				EmojiData/1f463.json,
+				EmojiData/1f479.json,
+				EmojiData/1f480.json,
+				EmojiData/1f490.json,
+				EmojiData/1f493.json,
+				EmojiData/1f494.json,
+				EmojiData/1f495.json,
+				EmojiData/1f496.json,
+				EmojiData/1f497.json,
+				EmojiData/1f498.json,
+				EmojiData/1f499.json,
+				EmojiData/1f508.json,
+				EmojiData/1f512.json,
+				EmojiData/1f514.json,
+				EmojiData/1f525.json,
+				"EmojiData/1f570-fe0f.json",
+				"EmojiData/1f573-fe0f.json",
+				"EmojiData/1f577-fe0f.json",
+				"EmojiData/1f587-fe0f.json",
+				EmojiData/1f600.json,
+				EmojiData/1f601.json,
+				EmojiData/1f602.json,
+				EmojiData/1f603.json,
+				EmojiData/1f604.json,
+				EmojiData/1f605.json,
+				EmojiData/1f606.json,
+				EmojiData/1f607.json,
+				EmojiData/1f608.json,
+				EmojiData/1f609.json,
+				EmojiData/1f610.json,
+				EmojiData/1f611.json,
+				EmojiData/1f612.json,
+				EmojiData/1f613.json,
+				EmojiData/1f614.json,
+				EmojiData/1f615.json,
+				EmojiData/1f616.json,
+				EmojiData/1f617.json,
+				EmojiData/1f618.json,
+				EmojiData/1f619.json,
+				EmojiData/1f620.json,
+				EmojiData/1f621.json,
+				EmojiData/1f622.json,
+				EmojiData/1f623.json,
+				EmojiData/1f624.json,
+				EmojiData/1f625.json,
+				EmojiData/1f626.json,
+				EmojiData/1f627.json,
+				EmojiData/1f628.json,
+				EmojiData/1f629.json,
+				EmojiData/1f630.json,
+				EmojiData/1f631.json,
+				EmojiData/1f632.json,
+				EmojiData/1f633.json,
+				EmojiData/1f634.json,
+				EmojiData/1f635.json,
+				"EmojiData/1f636-200d-1f32b-fe0f.json",
+				EmojiData/1f636.json,
+				EmojiData/1f637.json,
+				EmojiData/1f641.json,
+				"EmojiData/1f642-200d-2194-fe0f.json",
+				"EmojiData/1f642-200d-2195-fe0f.json",
+				EmojiData/1f642.json,
+				EmojiData/1f643.json,
+				EmojiData/1f644.json,
+				EmojiData/1f648.json,
+				EmojiData/1f680.json,
+				EmojiData/1f682.json,
+				EmojiData/1f695.json,
+				EmojiData/1f697.json,
+				EmojiData/1f910.json,
+				EmojiData/1f911.json,
+				EmojiData/1f912.json,
+				EmojiData/1f913.json,
+				EmojiData/1f914.json,
+				EmojiData/1f915.json,
+				EmojiData/1f916.json,
+				EmojiData/1f917.json,
+				EmojiData/1f920.json,
+				EmojiData/1f921.json,
+				EmojiData/1f922.json,
+				EmojiData/1f923.json,
+				EmojiData/1f924.json,
+				EmojiData/1f925.json,
+				EmojiData/1f927.json,
+				EmojiData/1f928.json,
+				EmojiData/1f929.json,
+				EmojiData/1f937.json,
+				EmojiData/1f940.json,
+				EmojiData/1f941.json,
+				EmojiData/1f942.json,
+				EmojiData/1f945.json,
+				EmojiData/1f947.json,
+				EmojiData/1f948.json,
+				EmojiData/1f949.json,
+				EmojiData/1f950.json,
+				EmojiData/1f951.json,
+				EmojiData/1f952.json,
+				EmojiData/1f953.json,
+				EmojiData/1f954.json,
+				EmojiData/1f955.json,
+				EmojiData/1f957.json,
+				EmojiData/1f958.json,
+				EmojiData/1f959.json,
+				EmojiData/1f960.json,
+				EmojiData/1f962.json,
+				EmojiData/1f963.json,
+				EmojiData/1f964.json,
+				EmojiData/1f965.json,
+				EmojiData/1f966.json,
+				EmojiData/1f967.json,
+				EmojiData/1f968.json,
+				EmojiData/1f969.json,
+				EmojiData/1f970.json,
+				EmojiData/1f971.json,
+				EmojiData/1f972.json,
+				EmojiData/1f973.json,
+				EmojiData/1f974.json,
+				EmojiData/1f975.json,
+				EmojiData/1f976.json,
+				EmojiData/1f978.json,
+				EmojiData/1f979.json,
+				EmojiData/1f980.json,
+				EmojiData/1f981.json,
+				EmojiData/1f982.json,
+				EmojiData/1f984.json,
+				EmojiData/1f987.json,
+				EmojiData/1f988.json,
+				EmojiData/1f989.json,
+				EmojiData/1f994.json,
+				EmojiData/1f997.json,
+				EmojiData/1f999.json,
+				EmojiData/1fa7a.json,
+				EmojiData/1fa8f.json,
+				EmojiData/1fa70.json,
+				EmojiData/1fa75.json,
+				EmojiData/1fa76.json,
+				EmojiData/1fa77.json,
+				EmojiData/1fa78.json,
+				EmojiData/1fa80.json,
+				EmojiData/1fa81.json,
+				EmojiData/1fa82.json,
+				EmojiData/1fa83.json,
+				EmojiData/1fa84.json,
+				EmojiData/1fa87.json,
+				EmojiData/1fa88.json,
+				EmojiData/1fa90.json,
+				EmojiData/1fa94.json,
+				EmojiData/1fa95.json,
+				EmojiData/1fa97.json,
+				EmojiData/1fa98.json,
+				EmojiData/1faa1.json,
+				EmojiData/1faa4.json,
+				EmojiData/1faa8.json,
+				EmojiData/1faa9.json,
+				EmojiData/1faab.json,
+				EmojiData/1faad.json,
+				EmojiData/1fab2.json,
+				EmojiData/1fab3.json,
+				EmojiData/1fab4.json,
+				EmojiData/1fab5.json,
+				EmojiData/1fab7.json,
+				EmojiData/1fab8.json,
+				EmojiData/1fab9.json,
+				EmojiData/1fabb.json,
+				EmojiData/1fabf.json,
+				EmojiData/1fac0.json,
+				EmojiData/1fac1.json,
+				EmojiData/1fac2.json,
+				EmojiData/1fad0.json,
+				EmojiData/1fad1.json,
+				EmojiData/1fad2.json,
+				EmojiData/1fad3.json,
+				EmojiData/1fad4.json,
+				EmojiData/1fad5.json,
+				EmojiData/1fad6.json,
+				EmojiData/1fad7.json,
+				EmojiData/1fad8.json,
+				EmojiData/1fada.json,
+				EmojiData/1fadb.json,
+				EmojiData/1fadc.json,
+				EmojiData/1fae0.json,
+				EmojiData/1fae1.json,
+				EmojiData/1fae2.json,
+				EmojiData/1fae3.json,
+				EmojiData/1fae4.json,
+				EmojiData/1fae5.json,
+				EmojiData/1fae6.json,
+				EmojiData/1fae7.json,
+				EmojiData/1fae9.json,
+				EmojiData/1faf5.json,
+				EmojiData/2b50.json,
+				EmojiData/23f0.json,
+				EmojiData/23f3.json,
+				"EmojiData/26a0-fe0f.json",
+				EmojiData/26a1.json,
+				EmojiData/26bd.json,
+				EmojiData/26be.json,
+				EmojiData/26c4.json,
+				EmojiData/26c5.json,
+				EmojiData/26ce.json,
+				"EmojiData/26d3-fe0f.json",
+				"EmojiData/26f0-fe0f.json",
+				EmojiData/26f3.json,
+				"EmojiData/26f8-fe0f.json",
+				EmojiData/26fd.json,
+				EmojiData/231a.json,
+				EmojiData/231b.json,
+				"EmojiData/260e-fe0f.json",
+				"EmojiData/262e-fe0f.json",
+				"EmojiData/262f-fe0f.json",
+				"EmojiData/263a-fe0f.json",
+				EmojiData/264a.json,
+				EmojiData/264b.json,
+				EmojiData/264c.json,
+				EmojiData/264d.json,
+				EmojiData/264e.json,
+				EmojiData/264f.json,
+				"EmojiData/265f-fe0f.json",
+				"EmojiData/267b-fe0f.json",
+				"EmojiData/267e-fe0f.json",
+				"EmojiData/270f-fe0f.json",
+				"EmojiData/2049-fe0f.json",
+				"EmojiData/2601-fe0f.json",
+				"EmojiData/2602-fe0f.json",
+				"EmojiData/2604-fe0f.json",
+				EmojiData/2615.json,
+				"EmojiData/2622-fe0f.json",
+				"EmojiData/2623-fe0f.json",
+				"EmojiData/2639-fe0f.json",
+				EmojiData/2648.json,
+				EmojiData/2649.json,
+				EmojiData/2650.json,
+				EmojiData/2651.json,
+				EmojiData/2652.json,
+				EmojiData/2653.json,
+				"EmojiData/2660-fe0f.json",
+				"EmojiData/2665-fe0f.json",
+				"EmojiData/2668-fe0f.json",
+				EmojiData/2693.json,
+				"EmojiData/2696-fe0f.json",
+				"EmojiData/2699-fe0f.json",
+				"EmojiData/2702-fe0f.json",
+				EmojiData/2705.json,
+				"EmojiData/2708-fe0f.json",
+				"EmojiData/2712-fe0f.json",
+				EmojiData/2753.json,
+				EmojiData/2757.json,
+				"EmojiData/2763-fe0f.json",
+				"EmojiData/2764-fe0f-200d-1fa79.json",
+				"EmojiData/2764-fe0f.json",
+				"EmojiData/a9-fe0f.json",
+				"EmojiData/ae-fe0f.json",
+				generate_emojis.py,
+				Info.plist,
+				split_metadata.py,
+			);
+			target = 12FEBDE52EEF86E5001E55D9 /* Emoji Kitchen */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		12FEBDE82EEF86E5001E55D9 /* Emoji Kitchen */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Emoji Kitchen";
+			sourceTree = "<group>";
+		};
+		429454172EF725C1001642E1 /* Gboard */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				42D5271D2EF9D5BE00A288C2 /* Exceptions for "Gboard" folder in "Emoji Kitchen" target */,
+				42946C5C2EF739C1001642E1 /* Exceptions for "Gboard" folder in "Gboard" target */,
+			);
+			path = Gboard;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		12FEBDE32EEF86E5001E55D9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42D527282EFA59F000A288C2 /* ISEmojiView in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		12FEBDF52EEF876D001E55D9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42D527262EFA584100A288C2 /* ISEmojiView in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		12FEBDDD2EEF86E5001E55D9 = {
+			isa = PBXGroup;
+			children = (
+				42D527292EFA5A4A00A288C2 /* EmojiData */,
+				42946C692EF73F69001642E1 /* Products */,
+				12FEBDE82EEF86E5001E55D9 /* Emoji Kitchen */,
+				429454172EF725C1001642E1 /* Gboard */,
+				42D527242EFA584100A288C2 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		42946C642EF73DBF001642E1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		42946C692EF73F69001642E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				42946C632EF73DB0001642E1 /* Gboard.appex */,
+				42946C642EF73DBF001642E1 /* Frameworks */,
+				42946C662EF73DBF001642E1 /* Emoji Kitchen.app */,
+			);
+			path = Products;
+			sourceTree = "<group>";
+		};
+		42D527242EFA584100A288C2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		12FEBDE52EEF86E5001E55D9 /* Emoji Kitchen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 12FEBDF12EEF86E5001E55D9 /* Build configuration list for PBXNativeTarget "Emoji Kitchen" */;
+			buildPhases = (
+				12FEBDE22EEF86E5001E55D9 /* Sources */,
+				12FEBDE32EEF86E5001E55D9 /* Frameworks */,
+				42D5271B2EF9D5BE00A288C2 /* Resources */,
+				4227A74A2EFB311400E16528 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				421DE77E2EFA73E5003B7DA1 /* PBXTargetDependency */,
+				421DE7862EFB30CC003B7DA1 /* PBXTargetDependency */,
+				421DE7892EFB30D8003B7DA1 /* PBXTargetDependency */,
+				421DE78B2EFB30E0003B7DA1 /* PBXTargetDependency */,
+				421DE78D2EFB30F2003B7DA1 /* PBXTargetDependency */,
+				421DE78F2EFB30F9003B7DA1 /* PBXTargetDependency */,
+				4227A7492EFB311400E16528 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				12FEBDE82EEF86E5001E55D9 /* Emoji Kitchen */,
+				429454172EF725C1001642E1 /* Gboard */,
+			);
+			name = "Emoji Kitchen";
+			packageProductDependencies = (
+				42D527272EFA59F000A288C2 /* ISEmojiView */,
+			);
+			productName = emoji_kitchen;
+			productReference = 42946C662EF73DBF001642E1 /* Emoji Kitchen.app */;
+			productType = "com.apple.product-type.application";
+		};
+		12FEBDF72EEF876D001E55D9 /* Gboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 12FEBE012EEF876D001E55D9 /* Build configuration list for PBXNativeTarget "Gboard" */;
+			buildPhases = (
+				12FEBDF42EEF876D001E55D9 /* Sources */,
+				12FEBDF52EEF876D001E55D9 /* Frameworks */,
+				12FEBDF62EEF876D001E55D9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				421DE7802EFA73EA003B7DA1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				429454172EF725C1001642E1 /* Gboard */,
+			);
+			name = Gboard;
+			packageProductDependencies = (
+				42D527252EFA584100A288C2 /* ISEmojiView */,
+			);
+			productName = gboard_emojis;
+			productReference = 42946C632EF73DB0001642E1 /* Gboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		12FEBDDE2EEF86E5001E55D9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					12FEBDE52EEF86E5001E55D9 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					12FEBDF72EEF876D001E55D9 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 12FEBDE12EEF86E5001E55D9 /* Build configuration list for PBXProject "Emoji Kitchen" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 12FEBDDD2EEF86E5001E55D9;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				42D527232EFA57C000A288C2 /* XCRemoteSwiftPackageReference "ISEmojiView" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 12FEBDDD2EEF86E5001E55D9;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				12FEBDE52EEF86E5001E55D9 /* Emoji Kitchen */,
+				12FEBDF72EEF876D001E55D9 /* Gboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		12FEBDF62EEF876D001E55D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42D5272B2EFA5A5E00A288C2 /* EmojiData in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42D5271B2EF9D5BE00A288C2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42D5272A2EFA5A4A00A288C2 /* EmojiData in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		12FEBDE22EEF86E5001E55D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		12FEBDF42EEF876D001E55D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		421DE77E2EFA73E5003B7DA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = 421DE77D2EFA73E5003B7DA1 /* ISEmojiView */;
+		};
+		421DE7802EFA73EA003B7DA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = 421DE77F2EFA73EA003B7DA1 /* ISEmojiView */;
+		};
+		421DE7862EFB30CC003B7DA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 12FEBDF72EEF876D001E55D9 /* Gboard */;
+			targetProxy = 421DE7852EFB30CC003B7DA1 /* PBXContainerItemProxy */;
+		};
+		421DE7892EFB30D8003B7DA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 12FEBDF72EEF876D001E55D9 /* Gboard */;
+			targetProxy = 421DE7882EFB30D8003B7DA1 /* PBXContainerItemProxy */;
+		};
+		421DE78B2EFB30E0003B7DA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 12FEBDF72EEF876D001E55D9 /* Gboard */;
+			targetProxy = 421DE78A2EFB30E0003B7DA1 /* PBXContainerItemProxy */;
+		};
+		421DE78D2EFB30F2003B7DA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 12FEBDF72EEF876D001E55D9 /* Gboard */;
+			targetProxy = 421DE78C2EFB30F2003B7DA1 /* PBXContainerItemProxy */;
+		};
+		421DE78F2EFB30F9003B7DA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 12FEBDF72EEF876D001E55D9 /* Gboard */;
+			targetProxy = 421DE78E2EFB30F9003B7DA1 /* PBXContainerItemProxy */;
+		};
+		4227A7492EFB311400E16528 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 12FEBDF72EEF876D001E55D9 /* Gboard */;
+			targetProxy = 4227A7482EFB311400E16528 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		12FEBDEF2EEF86E5001E55D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = ProjectIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "";
+				ASSETCATALOG_COMPILER_STANDALONE_ICON_BEHAVIOR = all;
+				ASSETCATALOG_COMPILER_TARGET_STICKERS_ICON_ROLE = "";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 8335D63FW6;
+				EMBED_ASSET_PACKS_IN_PRODUCT_BUNDLE = YES;
+				ENABLE_ON_DEMAND_RESOURCES = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		12FEBDF02EEF86E5001E55D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = ProjectIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "";
+				ASSETCATALOG_COMPILER_STANDALONE_ICON_BEHAVIOR = all;
+				ASSETCATALOG_COMPILER_TARGET_STICKERS_ICON_ROLE = "";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 8335D63FW6;
+				EMBED_ASSET_PACKS_IN_PRODUCT_BUNDLE = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_ON_DEMAND_RESOURCES = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		12FEBDF22EEF86E5001E55D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ProjectIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "";
+				ASSETCATALOG_COMPILER_STANDALONE_ICON_BEHAVIOR = all;
+				ASSETCATALOG_COMPILER_TARGET_STICKERS_ICON_ROLE = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8335D63FW6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_CFBundleDisplayName = "Emoji Kitchen";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = "krisub.emoji-kitchen";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RESOURCES_TARGETED_DEVICE_FAMILY = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		12FEBDF32EEF86E5001E55D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = ProjectIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "";
+				ASSETCATALOG_COMPILER_STANDALONE_ICON_BEHAVIOR = all;
+				ASSETCATALOG_COMPILER_TARGET_STICKERS_ICON_ROLE = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8335D63FW6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_CFBundleDisplayName = "Emoji Kitchen";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "krisub.emoji-kitchen";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				RESOURCES_TARGETED_DEVICE_FAMILY = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		12FEBE022EEF876D001E55D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = ProjectIcon;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "";
+				ASSETCATALOG_COMPILER_TARGET_STICKERS_ICON_ROLE = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8335D63FW6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Gboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Emoji Kitchen";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = "krisub.emoji-kitchen.gboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		12FEBE032EEF876D001E55D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = ProjectIcon;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "";
+				ASSETCATALOG_COMPILER_TARGET_STICKERS_ICON_ROLE = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8335D63FW6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Gboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Emoji Kitchen";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "krisub.emoji-kitchen.gboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		12FEBDE12EEF86E5001E55D9 /* Build configuration list for PBXProject "Emoji Kitchen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				12FEBDEF2EEF86E5001E55D9 /* Debug */,
+				12FEBDF02EEF86E5001E55D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		12FEBDF12EEF86E5001E55D9 /* Build configuration list for PBXNativeTarget "Emoji Kitchen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				12FEBDF22EEF86E5001E55D9 /* Debug */,
+				12FEBDF32EEF86E5001E55D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		12FEBE012EEF876D001E55D9 /* Build configuration list for PBXNativeTarget "Gboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				12FEBE022EEF876D001E55D9 /* Debug */,
+				12FEBE032EEF876D001E55D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		42D527232EFA57C000A288C2 /* XCRemoteSwiftPackageReference "ISEmojiView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/isaced/ISEmojiView.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.3.5;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		421DE77D2EFA73E5003B7DA1 /* ISEmojiView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 42D527232EFA57C000A288C2 /* XCRemoteSwiftPackageReference "ISEmojiView" */;
+			productName = ISEmojiView;
+		};
+		421DE77F2EFA73EA003B7DA1 /* ISEmojiView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 42D527232EFA57C000A288C2 /* XCRemoteSwiftPackageReference "ISEmojiView" */;
+			productName = ISEmojiView;
+		};
+		42D527252EFA584100A288C2 /* ISEmojiView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 42D527232EFA57C000A288C2 /* XCRemoteSwiftPackageReference "ISEmojiView" */;
+			productName = ISEmojiView;
+		};
+		42D527272EFA59F000A288C2 /* ISEmojiView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 42D527232EFA57C000A288C2 /* XCRemoteSwiftPackageReference "ISEmojiView" */;
+			productName = ISEmojiView;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 12FEBDDE2EEF86E5001E55D9 /* Project object */;
+}

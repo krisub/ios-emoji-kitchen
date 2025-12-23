@@ -1,0 +1,15 @@
+{
+  "originHash" : "10f686b65003ff8eb92f1e7b361e56796939a6535344f80676ea4c17e264e0dc",
+  "pins" : [
+    {
+      "identity" : "isemojiview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/isaced/ISEmojiView.git",
+      "state" : {
+        "revision" : "531d932e9091ffd07a16b3976b26897e07b64a62",
+        "version" : "0.3.5"
+      }
+    }
+  ],
+  "version" : 3
+}

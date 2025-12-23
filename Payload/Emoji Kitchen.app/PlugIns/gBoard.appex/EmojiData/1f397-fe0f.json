@@ -1,0 +1,330 @@
+{
+  "alt": "reminder_ribbon",
+  "emoji": "🎗️",
+  "emojiCodepoint": "1f397-fe0f",
+  "gBoardOrder": 438,
+  "keywords": [
+    "reminder_ribbon",
+    "sports",
+    "cause",
+    "support",
+    "awareness",
+    "celebration"
+  ],
+  "category": "activities",
+  "subcategory": "event",
+  "combinations": {
+    "1fa77": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1fa77/u1fa77_u1f397-ufe0f.png",
+        "alt": "pink_heart-reminder_ribbon",
+        "leftEmoji": "🩷",
+        "leftEmojiCodepoint": "1fa77",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 127
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20221101/u1fa77/u1fa77_u1f397-ufe0f.png",
+        "alt": "pink_heart-reminder_ribbon",
+        "leftEmoji": "🩷",
+        "leftEmojiCodepoint": "1fa77",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20221101",
+        "isLatest": false,
+        "gBoardOrder": 127
+      }
+    ],
+    "2764-fe0f": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u2764-ufe0f/u2764-ufe0f_u1f397-ufe0f.png",
+        "alt": "heart-reminder_ribbon",
+        "leftEmoji": "❤️",
+        "leftEmojiCodepoint": "2764-fe0f",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 128
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20201001/u2764-ufe0f/u2764-ufe0f_u1f397-ufe0f.png",
+        "alt": "heart-reminder_ribbon",
+        "leftEmoji": "❤️",
+        "leftEmojiCodepoint": "2764-fe0f",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20201001",
+        "isLatest": false,
+        "gBoardOrder": 128
+      }
+    ],
+    "1f9e1": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1f9e1/u1f9e1_u1f397-ufe0f.png",
+        "alt": "orange_heart-reminder_ribbon",
+        "leftEmoji": "🧡",
+        "leftEmojiCodepoint": "1f9e1",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 129
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20201001/u1f9e1/u1f9e1_u1f397-ufe0f.png",
+        "alt": "orange_heart-reminder_ribbon",
+        "leftEmoji": "🧡",
+        "leftEmojiCodepoint": "1f9e1",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20201001",
+        "isLatest": false,
+        "gBoardOrder": 129
+      }
+    ],
+    "1f49b": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1f49b/u1f49b_u1f397-ufe0f.png",
+        "alt": "yellow_heart-reminder_ribbon",
+        "leftEmoji": "💛",
+        "leftEmojiCodepoint": "1f49b",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 130
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20201001/u1f49b/u1f49b_u1f397-ufe0f.png",
+        "alt": "yellow_heart-reminder_ribbon",
+        "leftEmoji": "💛",
+        "leftEmojiCodepoint": "1f49b",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20201001",
+        "isLatest": false,
+        "gBoardOrder": 130
+      }
+    ],
+    "1f49a": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1f49a/u1f49a_u1f397-ufe0f.png",
+        "alt": "green_heart-reminder_ribbon",
+        "leftEmoji": "💚",
+        "leftEmojiCodepoint": "1f49a",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 131
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20201001/u1f49a/u1f49a_u1f397-ufe0f.png",
+        "alt": "green_heart-reminder_ribbon",
+        "leftEmoji": "💚",
+        "leftEmojiCodepoint": "1f49a",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20201001",
+        "isLatest": false,
+        "gBoardOrder": 131
+      }
+    ],
+    "1fa75": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1fa75/u1fa75_u1f397-ufe0f.png",
+        "alt": "light_blue_heart-reminder_ribbon",
+        "leftEmoji": "🩵",
+        "leftEmojiCodepoint": "1fa75",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 132
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20221101/u1fa75/u1fa75_u1f397-ufe0f.png",
+        "alt": "light_blue_heart-reminder_ribbon",
+        "leftEmoji": "🩵",
+        "leftEmojiCodepoint": "1fa75",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20221101",
+        "isLatest": false,
+        "gBoardOrder": 132
+      }
+    ],
+    "1f499": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1f499/u1f499_u1f397-ufe0f.png",
+        "alt": "blue_heart-reminder_ribbon",
+        "leftEmoji": "💙",
+        "leftEmojiCodepoint": "1f499",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 133
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20201001/u1f499/u1f499_u1f397-ufe0f.png",
+        "alt": "blue_heart-reminder_ribbon",
+        "leftEmoji": "💙",
+        "leftEmojiCodepoint": "1f499",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20201001",
+        "isLatest": false,
+        "gBoardOrder": 133
+      }
+    ],
+    "1f49c": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1f49c/u1f49c_u1f397-ufe0f.png",
+        "alt": "purple_heart-reminder_ribbon",
+        "leftEmoji": "💜",
+        "leftEmojiCodepoint": "1f49c",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 134
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20201001/u1f49c/u1f49c_u1f397-ufe0f.png",
+        "alt": "purple_heart-reminder_ribbon",
+        "leftEmoji": "💜",
+        "leftEmojiCodepoint": "1f49c",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20201001",
+        "isLatest": false,
+        "gBoardOrder": 134
+      }
+    ],
+    "1f90e": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1f90e/u1f90e_u1f397-ufe0f.png",
+        "alt": "brown_heart-reminder_ribbon",
+        "leftEmoji": "🤎",
+        "leftEmojiCodepoint": "1f90e",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 135
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20201001/u1f90e/u1f90e_u1f397-ufe0f.png",
+        "alt": "brown_heart-reminder_ribbon",
+        "leftEmoji": "🤎",
+        "leftEmojiCodepoint": "1f90e",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20201001",
+        "isLatest": false,
+        "gBoardOrder": 135
+      }
+    ],
+    "1fa76": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1fa76/u1fa76_u1f397-ufe0f.png",
+        "alt": "grey_heart-reminder_ribbon",
+        "leftEmoji": "🩶",
+        "leftEmojiCodepoint": "1fa76",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 136
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20221101/u1fa76/u1fa76_u1f397-ufe0f.png",
+        "alt": "grey_heart-reminder_ribbon",
+        "leftEmoji": "🩶",
+        "leftEmojiCodepoint": "1fa76",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20221101",
+        "isLatest": false,
+        "gBoardOrder": 136
+      }
+    ],
+    "1f5a4": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1f5a4/u1f5a4_u1f397-ufe0f.png",
+        "alt": "black_heart-reminder_ribbon",
+        "leftEmoji": "🖤",
+        "leftEmojiCodepoint": "1f5a4",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 137
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20201001/u1f5a4/u1f5a4_u1f397-ufe0f.png",
+        "alt": "black_heart-reminder_ribbon",
+        "leftEmoji": "🖤",
+        "leftEmojiCodepoint": "1f5a4",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20201001",
+        "isLatest": false,
+        "gBoardOrder": 137
+      }
+    ],
+    "1f90d": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230821/u1f90d/u1f90d_u1f397-ufe0f.png",
+        "alt": "white_heart-reminder_ribbon",
+        "leftEmoji": "🤍",
+        "leftEmojiCodepoint": "1f90d",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20230821",
+        "isLatest": true,
+        "gBoardOrder": 138
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20201001/u1f90d/u1f90d_u1f397-ufe0f.png",
+        "alt": "white_heart-reminder_ribbon",
+        "leftEmoji": "🤍",
+        "leftEmojiCodepoint": "1f90d",
+        "rightEmoji": "🎗️",
+        "rightEmojiCodepoint": "1f397-fe0f",
+        "date": "20201001",
+        "isLatest": false,
+        "gBoardOrder": 138
+      }
+    ],
+    "1f308": [
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20230127/u1f397-ufe0f/u1f397-ufe0f_u1f308.png",
+        "alt": "reminder_ribbon-rainbow",
+        "leftEmoji": "🎗️",
+        "leftEmojiCodepoint": "1f397-fe0f",
+        "rightEmoji": "🌈",
+        "rightEmojiCodepoint": "1f308",
+        "date": "20230127",
+        "isLatest": true,
+        "gBoardOrder": 219
+      },
+      {
+        "gStaticUrl": "https://www.gstatic.com/android/keyboard/emojikitchen/20201001/u1f397-ufe0f/u1f397-ufe0f_u1f308.png",
+        "alt": "reminder_ribbon-rainbow",
+        "leftEmoji": "🎗️",
+        "leftEmojiCodepoint": "1f397-fe0f",
+        "rightEmoji": "🌈",
+        "rightEmojiCodepoint": "1f308",
+        "date": "20201001",
+        "isLatest": false,
+        "gBoardOrder": 219
+      }
+    ]
+  }
+}
